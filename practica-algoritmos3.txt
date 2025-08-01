@@ -1,0 +1,30 @@
+--------------------------------------
+PROBLEMÁTICA:
+El usuario quiere saber si un cliente puede entrar a su local según su edad.
+--------------------------------------
+ALGORITMO:
+1. Solicitar al usuario que ingrese la edad de su cliente.
+2. Verificar si la edad ingresada cumple con el requisito para entrar al local.
+3. Mostrar al usuario si su cliente puede o no entrar al local.
+--------------------------------------
+PSEUDOCÓDIGO
+Inicio
+    #Paso 1 : Solicitar al usuario que ingrese la edad de su cliente.
+    Mostrar mensaje: "Por favor, ingresá la edad del cliente: "
+    Leer el dato ingresasdoy asignarlo a la variable edad.
+
+    #Paso 2 : Verificar si la edad ingresada cumple con el requisito para entrar al local.
+    Si edad es >= 18 entonces
+        asignarle a la variable permitido = true
+    Sino
+        asignarle = false
+    Fin Si
+
+    #Paso 3 : Mostrar al usuario si su cliente puede o no entrar al local.
+    Si permitido
+        mostrar mensaje: "El cliente puede ingresar al local".
+    Sino
+        mostrar mensaje: "El cliente no puede ingresar al local siendo menor de edad".
+    Fin Si
+Fin
+--------------------------------------
